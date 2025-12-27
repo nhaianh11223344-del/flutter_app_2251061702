@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "403988068294",
+    "project_id": "baiktra-57516",
+    "storage_bucket": "baiktra-57516.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403988068294:android:0abc65a8d879e6a270e4c7",
+        "android_client_info": {
+          "package_name": "com.example.baiktra_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF1r2U8aBOUshcLhLl_ecU1Ps57HGfdKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
